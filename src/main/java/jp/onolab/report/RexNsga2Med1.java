@@ -82,7 +82,7 @@ public class RexNsga2Med1 {
      * @throws Exception
      */
     public static void main(String args[]) throws Exception {
-        int populationSize = 600; // Population size
+        int populationSize = 300; // Population size
     	String filenameOfEvals = "evals_pop" + populationSize + ".csv"; //filename of evaluation values at last generation.
     	String filenameOfFrontSize = "frontSize_pop" + populationSize + ".csv"; //filename of the transition of the front size.
         int dimOfVars = 10; //Dimension of the variable space
