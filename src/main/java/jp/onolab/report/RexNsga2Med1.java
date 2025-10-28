@@ -97,7 +97,7 @@ public class RexNsga2Med1 {
         TRexNsga2 nsga2 = new TRexNsga2(random); //REX/NSGA2
         int generation = 0; //Initializes the generation counter.
         PrintWriter pw = new PrintWriter(filenameOfFrontSize); //Opens a log file of the front size.
-        pw.println("generatoin,noOfEvaluasions,frontSize"); //Writes a header.
+        pw.println("generation,noOfEvaluasions,frontSize"); //Writes a header.
         while (true) {
         	List<TIndividual> offspring = nsga2.makeOffspring(population, noOfParents, noOfOffspring); //Makes offspring.
         	evaluate(function, offspring); //Evaluates offspring.
