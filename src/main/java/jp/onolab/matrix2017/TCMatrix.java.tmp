@@ -1,0 +1,15 @@
+package jp.onolab.matrix2017;
+
+import java.io.Serializable;
+import java.util.ArrayList;
+import java.util.Arrays;
+
+import jp.onolab.matrix2017.decompositions.TCCholeskyDecomposition;
+import jp.onolab.matrix2017.decompositions.TCEigenvalueDecomposition;
+import jp.onolab.matrix2017.decompositions.TCLUDecomposition;
+import jp.onolab.matrix2017.decompositions.TCQRDecomposition;
+import jp.onolab.matrix2017.decompositions.TCSingularValueDecomposition;
+import jp.onolab.random2013.ICRandom;
+
+/**
+ * 陦悟
